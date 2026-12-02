@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmos Explorer | Media</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Cosmos Explorer</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="media.html" class="active">Media</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Animation 3: Main HTML5 Canvas Animation -->
+        <section class="card">
+            <h2>Interactive Orbital Simulation (HTML5 Canvas)</h2>
+            <p>This canvas animation simulates a satellite orbiting a planet surrounded by drifting stars. Use the button below to toggle the orbit speed.</p>
+            <canvas id="spaceCanvas" width="600" height="300"></canvas>
+            <br>
+            <button id="speedBtn">Toggle Warp Speed</button>
+        </section>
+
+        <!-- Embedded Video -->
+        <section class="card">
+            <h2>Featured Space Documentary</h2>
+            <p>Watch this overview of our solar system and deep space discoveries.</p>
+            <div class="video-wrapper">
+                <iframe 
+                    width="560" 
+                    height="315" 
+                    src="https://youtube.com" 
+                    title="Solar System 101 | National Geographic" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Cosmos Explorer. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
