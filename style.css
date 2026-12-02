@@ -11,8 +11,10 @@ body {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
+    overflow-x: hidden;
 }
 
+/* Header & Navigation */
 header {
     background-color: #15192b;
     padding: 1.2rem 2rem;
@@ -20,55 +22,65 @@ header {
     justify-content: space-between;
     align-items: center;
     border-bottom: 2px solid #2b3252;
+    gap: 1rem;
 }
 
 header h1 {
     color: #64ffda;
-    font-size: 1.5rem;
+    font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+}
+
+nav {
+    display: flex;
+    gap: 1.5rem;
 }
 
 nav a {
     color: #e0e6ed;
     text-decoration: none;
-    margin-left: 1.5rem;
     font-weight: 500;
-    transition: color 0.3s ease;
+    padding: 0.4rem 0.8rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
 }
 
 nav a:hover, nav a.active {
     color: #64ffda;
+    background-color: rgba(100, 255, 218, 0.1);
 }
 
+/* Fluid Banner */
 .banner {
     background: linear-gradient(135deg, #1b2240 0%, #0b0d17 100%);
     text-align: center;
-    padding: 4rem 1rem;
+    padding: clamp(2.5rem, 6vw, 4.5rem) 1.5rem;
     border-bottom: 1px solid #2b3252;
 }
 
 .banner h2 {
-    font-size: 2.5rem;
+    font-size: clamp(1.75rem, 4.5vw, 2.75rem);
     margin-bottom: 1rem;
 }
 
 .animated-text {
-    font-size: 1.2rem;
+    font-size: clamp(1rem, 2vw, 1.25rem);
     color: #64ffda;
-    min-height: 1.5rem;
+    min-height: 1.8rem;
     font-family: monospace;
 }
 
+/* Main Content Area */
 main {
     flex: 1;
-    max-width: 850px;
+    max-width: 900px;
     width: 100%;
     margin: 2rem auto;
-    padding: 0 1rem;
+    padding: 0 1.25rem;
 }
 
 .card {
     background-color: #15192b;
-    padding: 2rem;
+    padding: clamp(1.25rem, 3vw, 2rem);
     border-radius: 10px;
     margin-bottom: 2rem;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
@@ -77,11 +89,13 @@ main {
 
 .card h2, .card h3 {
     color: #64ffda;
+    font-size: clamp(1.25rem, 3vw, 1.6rem);
     margin-bottom: 1rem;
 }
 
 .card p {
     line-height: 1.6;
+    font-size: clamp(0.95rem, 1.8vw, 1.05rem);
     margin-bottom: 1rem;
 }
 
@@ -102,20 +116,23 @@ main {
     transition: transform 0.3s ease;
 }
 
-/* Media Page Canvas & Video */
+/* Responsive Canvas & Video */
 canvas {
     background-color: #05070d;
     border: 2px solid #2b3252;
     border-radius: 8px;
-    max-width: 100%;
-    margin: 1rem 0;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    display: block;
+    margin: 1rem auto;
 }
 
 button {
     background-color: #64ffda;
     color: #0b0d17;
     border: none;
-    padding: 0.7rem 1.4rem;
+    padding: 0.8rem 1.6rem;
     font-size: 1rem;
     font-weight: bold;
     border-radius: 5px;
@@ -129,7 +146,7 @@ button:hover {
 
 .video-wrapper {
     position: relative;
-    padding-bottom: 56.25%; /* 16:9 ratio */
+    padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
     height: 0;
     overflow: hidden;
     border-radius: 8px;
@@ -146,8 +163,56 @@ button:hover {
 footer {
     background-color: #15192b;
     text-align: center;
-    padding: 1rem;
+    padding: 1.2rem 1rem;
     border-top: 1px solid #2b3252;
     font-size: 0.9rem;
     color: #8892b0;
+}
+
+/* =========================================
+   TABLET VIEW (768px and below)
+   ========================================= */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: center;
+        gap: 0.8rem;
+    }
+
+    main {
+        margin: 1.5rem auto;
+    }
+}
+
+/* =========================================
+   MOBILE VIEW (480px and below)
+   ========================================= */
+@media (max-width: 480px) {
+    nav {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.4rem;
+    }
+
+    nav a {
+        text-align: center;
+        padding: 0.65rem;
+        background-color: #1f253d;
+        display: block;
+    }
+
+    button {
+        width: 100%;
+        padding: 0.9rem;
+    }
+
+    .card {
+        border-radius: 8px;
+        margin-bottom: 1.25rem;
+    }
 }
