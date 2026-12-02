@@ -72,7 +72,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
             const centerX = canvas.width / 2;
             const centerY = canvas.height / 2;
-            const scale = canvas.width / 600; // Scales elements proportionally
+            const scale = canvas.width / 600;
             const orbitRadius = 90 * scale;
             const planetRadius = 35 * scale;
             const satRadius = Math.max(4, 8 * scale);
