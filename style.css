@@ -1,0 +1,153 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0b0d17;
+    color: #e0e6ed;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #15192b;
+    padding: 1.2rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #2b3252;
+}
+
+header h1 {
+    color: #64ffda;
+    font-size: 1.5rem;
+}
+
+nav a {
+    color: #e0e6ed;
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover, nav a.active {
+    color: #64ffda;
+}
+
+.banner {
+    background: linear-gradient(135deg, #1b2240 0%, #0b0d17 100%);
+    text-align: center;
+    padding: 4rem 1rem;
+    border-bottom: 1px solid #2b3252;
+}
+
+.banner h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.animated-text {
+    font-size: 1.2rem;
+    color: #64ffda;
+    min-height: 1.5rem;
+    font-family: monospace;
+}
+
+main {
+    flex: 1;
+    max-width: 850px;
+    width: 100%;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.card {
+    background-color: #15192b;
+    padding: 2rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    text-align: center;
+}
+
+.card h2, .card h3 {
+    color: #64ffda;
+    margin-bottom: 1rem;
+}
+
+.card p {
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+/* About Page Animation */
+.orbit-container {
+    margin-top: 1.5rem;
+    padding: 1rem;
+}
+
+.planet {
+    display: inline-block;
+    background-color: #2b3252;
+    color: #64ffda;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    font-weight: bold;
+    border: 1px solid #64ffda;
+    transition: transform 0.3s ease;
+}
+
+/* Media Page Canvas & Video */
+canvas {
+    background-color: #05070d;
+    border: 2px solid #2b3252;
+    border-radius: 8px;
+    max-width: 100%;
+    margin: 1rem 0;
+}
+
+button {
+    background-color: #64ffda;
+    color: #0b0d17;
+    border: none;
+    padding: 0.7rem 1.4rem;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 ratio */
+    height: 0;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+footer {
+    background-color: #15192b;
+    text-align: center;
+    padding: 1rem;
+    border-top: 1px solid #2b3252;
+    font-size: 0.9rem;
+    color: #8892b0;
+}
